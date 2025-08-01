@@ -1,0 +1,7 @@
+name = "user-system"
+main = "index.ts"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "USERS_KV"
+id = "d42a7a9fc2ff4080804ec70dad5aeded"
